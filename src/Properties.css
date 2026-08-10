@@ -1,0 +1,14 @@
+.title {
+  font-weight: bold;
+  font-size: large;
+  overflow: auto;
+  display: flexbox;
+}
+
+.shapeDropDown {
+  width: 240px;
+}
+
+.inputBox {
+  width: 230px;
+}

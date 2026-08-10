@@ -1,0 +1,28 @@
+.parentDiv {
+  display: flex;
+  gap: 20px;
+  padding: 10px;
+  height: 95vh;
+}
+
+.leftPanel {
+  flex: 2.5;
+  padding: 20px;
+  border: 2px;
+  background-color: antiquewhite;
+  border-radius: 20px;
+  flex-direction: column;
+}
+
+.canvasArea {
+  flex: 11;
+  padding: 20px;
+  border: 2px;
+  background-color: rgb(248, 247, 246);
+  border-radius: 20px;
+}
+
+.heading {
+  font-weight: bolder;
+  font-size: 25px;
+}
